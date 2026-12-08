@@ -44,8 +44,9 @@
     <!-- Licenses -->
     <licenses>
         <license>
-            <name>Creative Commons Attribution 4.0 International Public License</name>
-            <url>https://creativecommons.org/licenses/by/4.0/legalcode</url>
+            <name>MIT License</name>
+            <url>https://opensource.org/license/mit</url>
+            <distribution>repo</distribution>
         </license>
     </licenses>
 
@@ -59,6 +60,19 @@
     
     <!-- Build -->
     <build>
+        <resources>
+            <resource>
+                <directory>src/main/resources</directory>
+            </resource>
+            <resource>
+                <directory>${project.basedir}</directory>
+                <targetPath>META-INF</targetPath>
+                <includes>
+                    <include>LICENSE</include>
+                    <include>THIRD-PARTY-NOTICES.md</include>
+                </includes>
+            </resource>
+        </resources>
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
